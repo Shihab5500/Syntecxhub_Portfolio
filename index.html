@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahariyar Sani Shihab | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Shihab<span>.Dev</span></div>
+        
+        <input type="checkbox" id="menu-toggle-checkbox" style="display: none;">
+        <label for="menu-toggle-checkbox" class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="about" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Shahariyar Sani Shihab</span></h1>
+            <h3>MERN Stack Developer | React.js Specialist</h3>
+            <p>I build secure, scalable, and responsive web applications using modern technologies like React, Next.js, and Node.js. Passionate about creating impactful user experiences.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </header>
+
+    <section id="skills" class="section">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fa-brands fa-react"></i>
+                <h3>Frontend</h3>
+                <p>React.js, Next.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS</p>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-node-js"></i>
+                <h3>Backend</h3>
+                <p>Node.js, Express.js, MongoDB, JWT, Firebase Auth</p>
+            </div>
+            <div class="skill-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Tools</h3>
+                <p>Git, GitHub, VS Code, Vercel, Figma</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section bg-light">
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Blood Donation Platform</h3>
+                    <p>A full-stack role-based system connecting donors with recipients efficiently, featuring advanced search and secure dashboards.</p>
+                    <a href="#" class="btn-small">Live Link</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Clean City Tracker</h3>
+                    <p>A civic issue tracking system with real-time issue resolution tracking and secure role-based access control.</p>
+                    <a href="#" class="btn-small">Live Link</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <div class="contact-container">
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Shahariyar Sani Shihab. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
